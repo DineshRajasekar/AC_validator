@@ -1,0 +1,6 @@
+azure-ai-documentintelligence
+azure-identity
+gradio
+jira
+openai
+python-dotenv
